@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+
+    <!-- Favicon Icons -->
+    <link rel="icon" type="image/png" sizes="96x96" href="%PUBLIC_URL%/favicon-96x96.png" />
+    <link rel="icon" type="image/svg+xml" href="%PUBLIC_URL%/favicon.svg" />
+    <link rel="shortcut icon" href="%PUBLIC_URL%/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="%PUBLIC_URL%/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="PIGO Exchange" />
+    <link rel="manifest" href="%PUBLIC_URL%/site.webmanifest" />
+
+    <!-- Standard Metadata -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#020617" />
+    <meta name="description" content="PIGO Exchange - Trade Crypto with Precision & Speed" />
+
+    <!-- Page Title -->
+    <title>PIGO Exchange | Professional Cryptocurrency Trading Platform</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+      /* Loading spinner */
+      .loading-spinner {
+        border: 3px solid #f3f3f3;
+        border-top: 3px solid #f59e0b;
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+        animation: spin 1s linear infinite;
+      }
+
+      @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+
+      /* Scrollbar styling */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+
+      ::-webkit-scrollbar-track {
+        background: #0f172a;
+      }
+
+      ::-webkit-scrollbar-thumb {
+        background: #475569;
+        border-radius: 4px;
+      }
+
+      ::-webkit-scrollbar-thumb:hover {
+        background: #64748b;
+      }
+    </style>
+  </head>
+
+  <body>
+    <noscript>You need JavaScript to use PIGO Exchange.</noscript>
+
+    <!-- Loading screen -->
+    <div id="loading-screen" style="position: fixed; inset: 0; background: #020617; display: flex; justify-content: center; align-items: center; z-index: 9999;">
+      <div class="text-center">
+        <div class="loading-spinner mx-auto mb-4"></div>
+        <div class="text-slate-300 font-medium">Loading PIGO Exchange...</div>
+      </div>
+    </div>
+
+    <!-- React Root -->
+    <div id="root"></div>
+
+    <script>
+      // Hide loading on complete
+      window.addEventListener('load', () => {
+        document.getElementById('loading-screen').style.display = 'none';
+      });
+
+      // Fallback auto-hide
+      setTimeout(() => {
+        document.getElementById('loading-screen').style.display = 'none';
+      }, 3000);
+    </script>
+  </body>
+</html>
